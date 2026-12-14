@@ -30,7 +30,7 @@ Armor, shoulder pads and helmet, each with extra protection against heat damage 
 spacer-tier baseline, welded on at VFE Pirates' warcasket foundry and unlocked by its spacer
 warcaskets research. Mix and match with other warcaskets' pieces as you please.
 
-- **Armor:** Grants hemogen rush, allowing a pilot to accelerate their hemogen metabolism
+- **Torso:** Grants hemogen rush, allowing a pilot to accelerate their hemogen metabolism
   temporarily, making them much faster and stronger.
 - **Shoulders:** Grants dismember, engaging heavy burnout servos to tear a limb clean off most
   enemies. A hemogenic pilot can drain hemogen even from unwilling targets this way.

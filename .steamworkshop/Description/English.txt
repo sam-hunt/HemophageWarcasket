@@ -10,7 +10,7 @@ The Hemophage is an off-record 10th-generation warcasket that enhances hemogenic
 [h2]The Set[/h2]
 Armor, shoulder pads and helmet, each with extra protection against heat damage beyond the spacer-tier baseline. Mix and match with other warcaskets' pieces as you please.
 [list]
-[*][b]Armor:[/b] Grants hemogen rush, allowing a pilot to accelerate their hemogen metabolism temporarily, making them much faster and stronger.
+[*][b]Torso:[/b] Grants hemogen rush, allowing a pilot to accelerate their hemogen metabolism temporarily, making them much faster and stronger.
 [*][b]Shoulders:[/b] Grants dismember, engaging heavy burnout servos to tear a limb clean off most enemies. A hemogenic pilot can drain hemogen even from unwilling targets this way.
 [*][b]Helmet:[/b] Shields against sunlight sensitivity, and contains filters that steady against pyrophobia. Heavy plating covers a sanguophage's biggest weakness: getting their brains blown out.
 [/list]
