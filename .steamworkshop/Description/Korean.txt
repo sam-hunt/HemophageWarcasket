@@ -25,7 +25,7 @@ VFE Pirates의 워캐스킷을 입으면 원래 연구와 해킹을 할 수 없�
 [h1]모드 호환성[/h1]
 [list]
 [*]기존 세이브에 추가해도 안전합니다.
-[*]정착민이 세트에 안치된 동안에는 제거하면 안 됩니다.
+[*]정착민이 세트에 안치된 동안에는 모드를 제거하면 안 됩니다.
 [*]바이오테크: 필수입니다.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]: 필수입니다.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131]Save Our Ship 2[/url]: VFE Pirates의 기본 세트와 같은 규칙으로 선외활동(EVA) 등급을 받습니다.

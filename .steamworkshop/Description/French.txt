@@ -4,7 +4,7 @@ Un nouveau warcasket de niveau spatial pour [url=https://steamcommunity.com/shar
 
 [h1]À propos[/h1]
 
-L'Hémophage est un warcasket clandestin de 10e génération qui renforce les pilotes hémogéniques. Toutes les rumeurs accusent les sanguophages. Certains disent qu'ils en ont volé les plans pour les adapter, d'autres que tout s'est fait de l'intérieur, jusqu'au plus haut niveau.
+L'Hémophage est un warcasket clandestin de 10e génération qui renforce les pilotes hémogéniques. Quelle que soit la version, la rumeur accuse les sanguophages. Certains disent qu'ils en ont volé les plans pour les adapter, d'autres que tout s'est fait de l'intérieur, jusqu'au plus haut niveau.
 
 [hr][/hr]
 [h2]L'ensemble[/h2]
@@ -12,7 +12,7 @@ Torse, épaulières et casque, chacun doté d'une protection thermique supérieu
 [list]
 [*][b]Torse :[/b] donne la capacité « poussée d'hémogène ». Le pilote accélère pour un temps son métabolisme d'hémogène et devient bien plus rapide et plus fort.
 [*][b]Épaulières :[/b] donnent la capacité « démembrement ». De lourds servomoteurs, qui grillent à l'usage, arrachent net un membre à la plupart des ennemis. Un pilote hémogénique peut ainsi extraire de l'hémogène de cibles même récalcitrantes.
-[*][b]Casque :[/b] protège du soleil les pilotes sensibles aux UV, et ses filtres apaisent la pyrophobie. Un épais blindage protège le sanguophage de la seule chose qu'il ne supporte pas : se faire sauter la cervelle.
+[*][b]Casque :[/b] protège du soleil les pilotes sensibles aux UV, et ses filtres apaisent la pyrophobie. Un épais blindage protège le sanguophage de sa plus grande faiblesse : se faire sauter la cervelle.
 [/list]
 
 [h2]Sanguophages des quêtes[/h2]
@@ -38,8 +38,8 @@ Le pilote peut toujours faire de la recherche et pirater, ce que les warcaskets 
 [hr][/hr]
 [h1]FAQ[/h1]
 
-[b]Q : Comment l'obtenir ?[/b]
-R : Recherchez « spacer warcaskets » (warcaskets spatiaux), puis soudez l'ensemble sur un colon à la fonderie de warcaskets, comme n'importe quel autre.
+[b]Q : Comment obtenir l'ensemble ?[/b]
+R : Recherchez « spacer warcaskets » (warcaskets spatiaux), puis soudez l'ensemble sur un colon à la fonderie de warcaskets, comme n'importe quel autre ensemble.
 
 [b]Q : Le pilote doit-il être un sanguophage ?[/b]
 R : Non. N'importe quel pilote porteur du gène hémogénique peut profiter de toutes les fonctions de l'ensemble. Sans ce gène, le pilote ne peut ni utiliser la poussée d'hémogène ni extraire de l'hémogène lors d'un démembrement.

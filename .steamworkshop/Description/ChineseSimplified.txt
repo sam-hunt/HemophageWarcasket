@@ -24,8 +24,8 @@ VFE海盗的战棺原本会禁止研究和骇入，这套战棺的驾驶员仍�
 [hr][/hr]
 [h1]模组兼容性[/h1]
 [list]
-[*]可安全添加至现有存档。
-[*]仍有殖民者封在这套战棺里时，不可安全移除。
+[*]可以放心加入现有存档。
+[*]有人仍封在这套战棺里时，不能放心移除本模组。
 [*]生物技术：必需。
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]：必需。
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131]Save Our Ship 2[/url]：与VFE海盗自带套装遵循相同规则，具备舱外活动（EVA）能力。

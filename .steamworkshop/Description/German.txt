@@ -12,11 +12,11 @@ Rüstung, Schulterpanzer und Helm haben jeweils mehr Hitzeschutz, als bei Kriegs
 [list]
 [*][b]Torso:[/b] Bringt die Fähigkeit 'Hämogenschub' mit. Der Pilot beschleunigt damit vorübergehend seinen Hämogenstoffwechsel und wird deutlich schneller und stärker.
 [*][b]Schulterpanzer:[/b] Bringen die Fähigkeit 'Zerstückeln' mit. Schwere Servos arbeiten dabei bis zum Durchbrennen und reißen den meisten Feinden eine Gliedmaße glatt ab. So entzieht ein hämogenischer Pilot dem Ziel Hämogen, ob es will oder nicht.
-[*][b]Helm:[/b] Schützt bei UV-Anfälligkeit vor Sonnenlicht und enthält Filter, die bei Pyrophobie die Nerven beruhigen. Dazu schwere Panzerung gegen das Einzige, was einem Sanguophagen wirklich Angst machen sollte: eine Kugel ins Hirn.
+[*][b]Helm:[/b] Schützt bei UV-Anfälligkeit vor Sonnenlicht und enthält Filter, die bei Pyrophobie die Nerven beruhigen. Dazu schwere Panzerung gegen die größte Schwäche eines Sanguophagen: eine Kugel ins Hirn.
 [/list]
 
 [h2]Sanguophagen aus Quests[/h2]
-Je stärker die Sanguophagen-Quests aus Biotech ausfallen, desto eher bringen sie jetzt auch Kriegssärge mit. Der Hämophagen-Kriegssarg selbst kann auftauchen, und begleitende Diener können in einfacheren Kriegssärgen eintreffen. Das lässt sich in den Mod-Einstellungen anpassen.
+Je stärker die Sanguophagen-Quests aus Biotech ausfallen, desto eher kommen darin jetzt auch Kriegssärge vor. Der Hämophagen-Kriegssarg selbst kann auftauchen, und begleitende Diener können in Marinerüstung oder einfacheren Kriegssärgen eintreffen. Das lässt sich in den Mod-Einstellungen anpassen.
 
 [h2]Aktivierte Arbeitstypen[/h2]
 Der Pilot kann weiterhin forschen und hacken, was die Kriegssärge aus VFE Pirates sonst sperren. Auch das lässt sich in den Mod-Einstellungen erweitern oder einschränken.
@@ -24,7 +24,7 @@ Der Pilot kann weiterhin forschen und hacken, was die Kriegssärge aus VFE Pirat
 [hr][/hr]
 [h1]Mod-Kompatibilität[/h1]
 [list]
-[*]Kann gefahrlos zu bestehenden Spielständen hinzugefügt werden.
+[*]Kann gefahrlos zu bestehenden Speicherständen hinzugefügt werden.
 [*]Kann nicht gefahrlos entfernt werden, solange jemand in das Set eingeschweißt ist.
 [*]Biotech: erforderlich.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]: erforderlich.
@@ -38,7 +38,7 @@ Der Pilot kann weiterhin forschen und hacken, was die Kriegssärge aus VFE Pirat
 [hr][/hr]
 [h1]FAQ[/h1]
 
-[b]F: Wie bekomme ich es?[/b]
+[b]F: Wie bekomme ich das Set?[/b]
 A: Erforsche das Projekt 'Raumfahrt-Kriegssärge' und baue das Set dann wie jedes andere in der Kriegssarg-Gießerei.
 
 [b]F: Muss der Pilot ein Sanguophage sein?[/b]

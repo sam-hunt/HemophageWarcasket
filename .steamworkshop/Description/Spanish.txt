@@ -16,7 +16,7 @@ Consta de torso, hombreras y casco, y cada pieza lleva más protección contra e
 [/list]
 
 [h2]Sanguífagos de misiones[/h2]
-Cuando son lo bastante difíciles, las misiones de sanguífagos de Biotech ahora pueden incluir ataúdes de guerra: un sanguífago puede llegar sepultado en el propio Hemófago, y los sanguiesclavos que lo acompañan, en ataúdes de guerra menores. Puedes ajustarlo en las opciones del mod.
+Cuando son lo bastante difíciles, las misiones de sanguífagos de Biotech ahora pueden incluir ataúdes de guerra: un sanguífago puede llegar sepultado en el propio Hemófago, y los sanguiesclavos que lo acompañan, con servoarmaduras o ataúdes de guerra menores. Puedes ajustarlo en las opciones del mod.
 
 [h2]Tipos de trabajo activados[/h2]
 El piloto puede seguir investigando y hackeando, algo que los ataúdes de guerra de VFE Pirates no permiten. En las opciones del mod también puedes ampliar o reducir la lista de trabajos.

@@ -24,8 +24,8 @@ O piloto ainda pode pesquisar e hackear, trabalhos que as carcaças de guerra do
 [hr][/hr]
 [h1]Compatibilidade[/h1]
 [list]
-[*]Seguro para adicionar a jogos salvos existentes.
-[*]Não é seguro remover enquanto houver um colono integrado ao conjunto.
+[*]Adicionar a jogos salvos existentes é seguro.
+[*]Remover o mod não é seguro enquanto houver um colono integrado ao conjunto.
 [*]Biotech: obrigatória.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]: obrigatório.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131]Save Our Ship 2[/url]: vale como traje de EVA pelas mesmas regras dos conjuntos do próprio VFE Pirates.
@@ -38,7 +38,7 @@ O piloto ainda pode pesquisar e hackear, trabalhos que as carcaças de guerra do
 [hr][/hr]
 [h1]Perguntas frequentes[/h1]
 
-[b]P: Como faço para conseguir uma?[/b]
+[b]P: Como consigo a Hemófaga?[/b]
 R: Pesquise "carcaças de guerra espaciais" e depois integre o conjunto na fundição de carcaças de guerra, como qualquer outro.
 
 [b]P: O piloto precisa ser sanguófago?[/b]
