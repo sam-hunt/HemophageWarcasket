@@ -1,7 +1,7 @@
 ---
 name: translate
 description: Generate, update, or audit mod localization (DefInjected plus one Keyed file) for a target language, grounded in Vanilla Factions Expanded - Pirates warcasket terminology plus vanilla Core and Biotech apparel and gene terminology for Hemophage Warcasket's single warcasket set. Use when asked to add a language, update translations, or check translation freshness.
-argument-hint: "[language, e.g. German | update | check]"
+argument-hint: "[language, e.g. French | update | check]"
 ---
 
 # Translate
@@ -126,8 +126,8 @@ notes for the shim or flow edit this repo owes before continuing.
   `1.6/Languages/<Language>/WordInfo/plural.txt` line for it (and, in
   Russian, `case.txt` rows for both numbers, which the worker reads to
   choose the form after a number); a `plural.txt` line for Core's
-  component label where the worker's fallback mangles it (German's
-  `Bauteil`, Brazilian Portuguese's `componente`, which the base worker
+  component label where the worker's fallback mangles it (Brazilian
+  Portuguese's `componente`, which the base worker
   returns unchanged); and sentences that take the counted noun in its bare
   citation form, after a colon or as a subject or direct object, never in
   a slot that would decline it. French's worker never reads the table, so
@@ -136,9 +136,9 @@ notes for the shim or flow edit this repo owes before continuing.
   files (`l10n/lessons.md` has the decompile-verified worker map; the
   Medic and Toxin Warcasket glossaries are the worked examples). Vanilla
   also prints the charge noun through `{CHARGENOUN_plural}` and
-  `{lookup: ...}` in five Keyed strings of its own, and German switches on
-  its gender there, so a feminine or neuter noun adds a `WordInfo/Gender/`
-  line.
+  `{lookup: ...}` in five Keyed strings of its own, and Castilian's
+  `{CHARGENOUN_indefinite}` there picks `un`/`una` from the gender lookup,
+  so a feminine noun adds a `WordInfo/Gender/` line.
 - **Enumerate the key set from `Scripts/expected-injections.json`, never
   from a Languages folder or by scanning `1.6/Defs/`.** The sidecar is a
   dump of what the live game walks; regenerate it (game closed) with
@@ -196,7 +196,7 @@ notes for the shim or flow edit this repo owes before continuing.
     grammar around it, and the possessive, on the language's Core combat
     packs (`l10n/lessons.md` on the possessive symbol), and copy into the
     list any helper rule those packs lean on that lives in an include this
-    pack does not have, as the German list does. The part is a limb or a
+    pack does not have. The part is a limb or a
     head, so no line may assume which.
   - `DefInjected/TraitDef/` for `HPWC_WarcasketTrait_Hemophage`:
     `degreeDatas.warcasket.label` and `degreeDatas.warcasket.description`
