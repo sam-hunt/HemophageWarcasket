@@ -22,6 +22,7 @@ welcome too.
 | Simplified Chinese   | Machine-assisted | Fable 5.2 |
 | Russian              | Machine-assisted | Fable 5.2 |
 | Korean               | Machine-assisted | Fable 5.2 |
+| German               | Machine-assisted | Fable 5.2 |
 | Spanish              | Machine-assisted | Fable 5.2 |
 | French               | Machine-assisted | Fable 5.2 |
 | Brazilian Portuguese | Machine-assisted | Fable 5.2 |
