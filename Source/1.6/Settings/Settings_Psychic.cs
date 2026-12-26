@@ -13,9 +13,11 @@ namespace HemophageWarcasket;
 // say why the three of them leave a sanguophage psychically deaf. Every row runs as far above
 // zero as below it, from a piece that deafens a baseliner alone to one that doubles their
 // sensitivity, so a player can drop the deafness or turn it into a bonus. The summary gives
-// the three rows' sum, the full set's. The header carries the icon of Biotech's psy-sensitive
-// gene, the one the sanguophage carries, read off the gene def at draw time: a vanilla texture,
-// which a play-data reload leaves alone, on a def that reload replaces.
+// the three rows' sum, the full set's. The header's icon follows that sum, as what the full
+// set leaves a baseliner's 100% at: Biotech's psychically deaf gene's at 0% or under, its
+// psychically dull gene's short of 100%, and from there up its psy-sensitive gene's, the one
+// the sanguophage carries. Each is read off its gene def at draw time: a vanilla texture, which
+// a play-data reload leaves alone, on a def that reload replaces.
 //
 // The section needs the three piece defs alone, so it stands while the abilities' defs are
 // missing. A piece whose entry another mod's patch has removed has no field to write: its row
@@ -37,7 +39,9 @@ namespace HemophageWarcasket;
 //     The entry stays in the list: it is the field its row writes.
 public partial class HemophageWarcasketSettings
 {
-    private const string PsychicGeneDefName = "PsychicAbility_Enhanced";
+    private const string PsychicDeafGeneDefName = "PsychicAbility_Deaf";
+    private const string PsychicDullGeneDefName = "PsychicAbility_Dull";
+    private const string PsychicSensitiveGeneDefName = "PsychicAbility_Enhanced";
 
     // ThingDef's private cache of DescriptionDetailed, a string.
     public const string DescriptionCacheFieldName = "descriptionDetailedCached";
@@ -140,7 +144,7 @@ public partial class HemophageWarcasketSettings
     {
         if (psychicPieces == null || !Array.Exists(psychicPieces, piece => piece.Found))
             return;
-        SectionHeader(listing, "HPWC_SectionPsychic", DefDatabase<GeneDef>.GetNamedSilentFail(PsychicGeneDefName)?.Icon,
+        SectionHeader(listing, "HPWC_SectionPsychic", PsychicIcon(PsychicTotal()),
             HeaderTip("HPWC_SectionPsychic".Translate(), "HPWC_SectionPsychicDesc".Translate()));
         SummaryRow(listing, PsychicSummary);
         foreach (PsychicPiece piece in psychicPieces)
@@ -150,9 +154,8 @@ public partial class HemophageWarcasketSettings
         }
     }
 
-    // What the section's rows amount to: the sum of the pieces' offsets, the full set's, as
-    // one it lowers the pilot's sensitivity by, raises it by or leaves alone.
-    private string PsychicSummary()
+    // The sum of the pieces' offsets, the full set's, in whole percent.
+    private int PsychicTotal()
     {
         float sum = 0f;
         foreach (PsychicPiece piece in psychicPieces)
@@ -160,7 +163,23 @@ public partial class HemophageWarcasketSettings
             if (piece.Found)
                 sum += piece.slider.Value;
         }
-        int total = Mathf.RoundToInt(sum);
+        return Mathf.RoundToInt(sum);
+    }
+
+    // The header's icon for a total, by what it leaves of a baseliner's 100%.
+    private static Texture2D PsychicIcon(int total)
+    {
+        string gene = total <= -PercentScale ? PsychicDeafGeneDefName
+            : total < 0 ? PsychicDullGeneDefName
+            : PsychicSensitiveGeneDefName;
+        return DefDatabase<GeneDef>.GetNamedSilentFail(gene)?.Icon;
+    }
+
+    // What the section's rows amount to: the full set's total, as one it lowers the pilot's
+    // sensitivity by, raises it by or leaves alone.
+    private string PsychicSummary()
+    {
+        int total = PsychicTotal();
         if (total == 0)
             return "HPWC_PsychicSummaryNone".Translate();
         return (total < 0 ? "HPWC_PsychicSummaryLower" : "HPWC_PsychicSummaryRaise").Translate(Percent(Mathf.Abs(total)));
