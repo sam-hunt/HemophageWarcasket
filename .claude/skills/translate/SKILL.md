@@ -91,9 +91,10 @@ notes for the shim or flow edit this repo owes before continuing.
     description as theirs, so `HPWC_SectionRush` and
     `HPWC_SectionDismember` are the two abilities' labels, capitalized as
     a header), and each row's label and `...Desc` tooltip. Labels carry no
-    unit: the row's value shows it. Every tooltip ends on `Default: {0}.`,
-    the default as the row shows it; `HPWC_DismemberReloadCostDesc` also
-    takes `{1}`, the reload item's label pluralized by the language worker.
+    unit: the row's value shows it. A checkbox's tooltip ends on
+    `Default: {0}.`, its default's word; a slider's names no default, which
+    the suffix marks beside its value. `HPWC_DismemberReloadCostDesc` takes
+    only `{1}`, the reload item's label pluralized by the language worker.
     The summaries are whole sentences, one key per combination of rows at
     zero, so no language joins two: the rush's four (`HPWC_RushSummary*`),
     Dismember's four (`HPWC_DismemberSummary*`, whose `{5}` and `{6}` are

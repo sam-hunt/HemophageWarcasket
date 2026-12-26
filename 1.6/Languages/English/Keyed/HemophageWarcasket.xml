@@ -23,29 +23,29 @@
 
   <!-- After a slider's value while it is unset -->
   <HPWC_DefaultSuffix> (default)</HPWC_DefaultSuffix>
-  <!-- A checkbox's default in its tooltip -->
+  <!-- A checkbox's default, {0} in its tooltip. A slider's tooltip names no default, since the suffix above marks it beside the value -->
   <HPWC_Enabled>enabled</HPWC_Enabled>
   <HPWC_Disabled>disabled</HPWC_Disabled>
   <!-- A slider's value at its off end -->
   <HPWC_Off>Off</HPWC_Off>
 
-  <!-- Hemogen rush section (Source/1.6/Settings/Settings_Rush.cs). {0} in every tooltip is the default -->
+  <!-- Hemogen rush section (Source/1.6/Settings/Settings_Rush.cs) -->
   <HPWC_SectionRush>Hemogen rush</HPWC_SectionRush>
 
   <HPWC_RushStartCost>Hemogen cost to start</HPWC_RushStartCost>
-  <HPWC_RushStartCostDesc>The amount of hemogen the pilot spends each time a rush starts. Default: {0}.</HPWC_RushStartCostDesc>
+  <HPWC_RushStartCostDesc>The amount of hemogen the pilot spends each time a rush starts.</HPWC_RushStartCostDesc>
 
   <HPWC_RushDrain>Hemogen per second</HPWC_RushDrain>
-  <HPWC_RushDrainDesc>The amount of hemogen the pilot spends each second while the rush is running. Default: {0}.</HPWC_RushDrainDesc>
+  <HPWC_RushDrainDesc>The amount of hemogen the pilot spends each second while the rush is running.</HPWC_RushDrainDesc>
 
   <HPWC_RushReserve>Hemogen reserve</HPWC_RushReserve>
-  <HPWC_RushReserveDesc>The hemogen level at which the rush will stop on its own. At zero, it will run until the pilot has no hemogen left and develops a hemogen craving. Default: {0}.</HPWC_RushReserveDesc>
+  <HPWC_RushReserveDesc>The hemogen level at which the rush will stop on its own. At zero, it will run until the pilot has no hemogen left and develops a hemogen craving.</HPWC_RushReserveDesc>
 
   <HPWC_RushMoveSpeed>Move speed</HPWC_RushMoveSpeed>
-  <HPWC_RushMoveSpeedDesc>The pilot's move speed during a hemogen rush, compared to normal. Default: {0}.</HPWC_RushMoveSpeedDesc>
+  <HPWC_RushMoveSpeedDesc>The pilot's move speed during a hemogen rush, compared to normal.</HPWC_RushMoveSpeedDesc>
 
   <HPWC_RushMeleeDamage>Melee damage</HPWC_RushMeleeDamage>
-  <HPWC_RushMeleeDamageDesc>How much damage the pilot's melee attacks will do during a hemogen rush, compared to normal. Default: {0}.</HPWC_RushMeleeDamageDesc>
+  <HPWC_RushMeleeDamageDesc>How much damage the pilot's melee attacks will do during a hemogen rush, compared to normal.</HPWC_RushMeleeDamageDesc>
 
   <HPWC_RushGlowPulse>Pulsing glow</HPWC_RushGlowPulse>
   <HPWC_RushGlowPulseDesc>When enabled, the warcasket's glow will pulse like a heartbeat during a hemogen rush. When disabled, the glow will stay at full brightness. Default: {0}.</HPWC_RushGlowPulseDesc>
@@ -64,32 +64,32 @@
   <HPWC_SectionDismember>Dismember</HPWC_SectionDismember>
 
   <HPWC_DismemberStrikes>Strike capacity</HPWC_DismemberStrikes>
-  <HPWC_DismemberStrikesDesc>The number of strikes the shoulders hold when full. Default: {0}.</HPWC_DismemberStrikesDesc>
+  <HPWC_DismemberStrikesDesc>The number of strikes the shoulders hold when full.</HPWC_DismemberStrikesDesc>
 
   <!-- {1} is the reload item in the plural, such as "components" -->
   <HPWC_DismemberReloadCost>Reload cost per strike</HPWC_DismemberReloadCost>
-  <HPWC_DismemberReloadCostDesc>The number of {1} it takes to reload one strike. Default: {0}.</HPWC_DismemberReloadCostDesc>
+  <HPWC_DismemberReloadCostDesc>The number of {1} it takes to reload one strike.</HPWC_DismemberReloadCostDesc>
 
   <HPWC_DismemberWindup>Casting time</HPWC_DismemberWindup>
-  <HPWC_DismemberWindupDesc>How long the pilot holds the target still before tearing off an arm or a leg. Default: {0}.</HPWC_DismemberWindupDesc>
+  <HPWC_DismemberWindupDesc>How long the pilot holds the target still before tearing off an arm or a leg.</HPWC_DismemberWindupDesc>
 
   <HPWC_DismemberCooldown>Cooldown</HPWC_DismemberCooldown>
-  <HPWC_DismemberCooldownDesc>The time the pilot must wait between strikes. Default: {0}.</HPWC_DismemberCooldownDesc>
+  <HPWC_DismemberCooldownDesc>The time the pilot must wait between strikes.</HPWC_DismemberCooldownDesc>
 
   <HPWC_DismemberDamage>Strike damage</HPWC_DismemberDamage>
-  <HPWC_DismemberDamageDesc>The damage a strike does to the limb it takes hold of, before the pilot's melee damage factor. A limb with more health than that will be wounded instead of torn off. Default: {0}.</HPWC_DismemberDamageDesc>
+  <HPWC_DismemberDamageDesc>The damage a strike does to the limb it takes hold of, before the pilot's melee damage factor. A limb with more health than that will be wounded instead of torn off.</HPWC_DismemberDamageDesc>
 
   <HPWC_DismemberDrainTime>Drain time</HPWC_DismemberDrainTime>
-  <HPWC_DismemberDrainTimeDesc>How long a hemogenic pilot spends draining hemogen from a human target. A full drain will give the same amount of hemogen however long it takes. Default: {0}.</HPWC_DismemberDrainTimeDesc>
+  <HPWC_DismemberDrainTimeDesc>How long a hemogenic pilot spends draining hemogen from a human target. A full drain will give the same amount of hemogen however long it takes.</HPWC_DismemberDrainTimeDesc>
 
   <HPWC_DismemberGain>Base hemogen gain</HPWC_DismemberGain>
-  <HPWC_DismemberGainDesc>The amount of hemogen the pilot gains from a full drain, which is affected by the target's body size. At zero, the pilot will not drain the target. Default: {0}.</HPWC_DismemberGainDesc>
+  <HPWC_DismemberGainDesc>The amount of hemogen the pilot gains from a full drain, which is affected by the target's body size. At zero, the pilot will not drain the target.</HPWC_DismemberGainDesc>
 
   <HPWC_DismemberBloodLoss>Blood loss</HPWC_DismemberBloodLoss>
-  <HPWC_DismemberBloodLossDesc>The blood loss a full drain causes in the target, on top of the bleeding from the lost limb. Default: {0}.</HPWC_DismemberBloodLossDesc>
+  <HPWC_DismemberBloodLossDesc>The blood loss a full drain causes in the target, on top of the bleeding from the lost limb.</HPWC_DismemberBloodLossDesc>
 
   <HPWC_DismemberSpatter>Blood spatter</HPWC_DismemberSpatter>
-  <HPWC_DismemberSpatterDesc>The number of blood spatters a strike will leave on the ground around the target. Default: {0}.</HPWC_DismemberSpatterDesc>
+  <HPWC_DismemberSpatterDesc>The number of blood spatters a strike will leave on the ground around the target.</HPWC_DismemberSpatterDesc>
 
   <HPWC_DismemberNonHostile>Allow non-hostile targets</HPWC_DismemberNonHostile>
   <HPWC_DismemberNonHostileDesc>When enabled, the pilot will be able to dismember targets that are not hostile, but this will anger their faction. When disabled, only hostile targets can be dismembered. Default: {0}.</HPWC_DismemberNonHostileDesc>
@@ -103,23 +103,23 @@
   <HPWC_DismemberSummaryNoDrain>The shoulders hold {5}, and each one is reloaded with {6}. A strike takes {0} to cast, and the pilot does not drain the target. The cooldown after a strike is {1}.</HPWC_DismemberSummaryNoDrain>
   <HPWC_DismemberSummaryNoCooldownNoDrain>The shoulders hold {5}, and each one is reloaded with {6}. A strike takes {0} to cast, and the pilot does not drain the target. The next strike can follow at once.</HPWC_DismemberSummaryNoCooldownNoDrain>
 
-  <!-- Helmet section (Source/1.6/Settings/Settings_Helmet.cs). {0} in every tooltip is the default -->
+  <!-- Helmet section (Source/1.6/Settings/Settings_Helmet.cs) -->
   <HPWC_SectionHelmet>Helmet</HPWC_SectionHelmet>
   <HPWC_SectionHelmetDesc>The sealed visor of the hemophage warcasket helmet keeps sunlight off a pilot who is sensitive to it and steadies a pilot who is afraid of fire.</HPWC_SectionHelmetDesc>
   <HPWC_HelmetSunlight>Sunlight protection</HPWC_HelmetSunlight>
   <HPWC_HelmetSunlightDesc>When enabled, the helmet will protect a pilot with a UV sensitivity gene from the effects of sunlight. When disabled, sunlight will slow such a pilot and lower their mood as usual. Default: {0}.</HPWC_HelmetSunlightDesc>
   <HPWC_HelmetPyrophobia>Fire terror chance</HPWC_HelmetPyrophobia>
-  <HPWC_HelmetPyrophobiaDesc>How often a pilot with the pyrophobia gene will flee in terror from a nearby fire, compared to normal. At 0%, the pilot will never flee from fire. Default: {0}.</HPWC_HelmetPyrophobiaDesc>
+  <HPWC_HelmetPyrophobiaDesc>How often a pilot with the pyrophobia gene will flee in terror from a nearby fire, compared to normal. At 0%, the pilot will never flee from fire.</HPWC_HelmetPyrophobiaDesc>
 
-  <!-- Psychic sensitivity section (Source/1.6/Settings/Settings_Psychic.cs): one row for each piece of the set, labeled by the piece. {0} in every tooltip is the default -->
+  <!-- Psychic sensitivity section (Source/1.6/Settings/Settings_Psychic.cs): one row for each piece of the set, labeled by the piece -->
   <HPWC_SectionPsychic>Psychic sensitivity</HPWC_SectionPsychic>
   <HPWC_SectionPsychicDesc>Each piece of the hemophage warcasket changes the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive.</HPWC_SectionPsychicDesc>
   <HPWC_PsychicArmor>Torso</HPWC_PsychicArmor>
-  <HPWC_PsychicArmorDesc>How much the torso of the hemophage warcasket will raise or lower its pilot's psychic sensitivity. Default: {0}.</HPWC_PsychicArmorDesc>
+  <HPWC_PsychicArmorDesc>How much the torso of the hemophage warcasket will raise or lower its pilot's psychic sensitivity.</HPWC_PsychicArmorDesc>
   <HPWC_PsychicShoulders>Shoulders</HPWC_PsychicShoulders>
-  <HPWC_PsychicShouldersDesc>How much the hemophage warcasket shoulders will raise or lower the pilot's psychic sensitivity. Default: {0}.</HPWC_PsychicShouldersDesc>
+  <HPWC_PsychicShouldersDesc>How much the hemophage warcasket shoulders will raise or lower the pilot's psychic sensitivity.</HPWC_PsychicShouldersDesc>
   <HPWC_PsychicHelmet>Helmet</HPWC_PsychicHelmet>
-  <HPWC_PsychicHelmetDesc>How much the hemophage warcasket helmet will raise or lower the pilot's psychic sensitivity. Default: {0}.</HPWC_PsychicHelmetDesc>
+  <HPWC_PsychicHelmetDesc>How much the hemophage warcasket helmet will raise or lower the pilot's psychic sensitivity.</HPWC_PsychicHelmetDesc>
   <!-- {0} is the three rows' sum as a signed percentage, such as "-120%" or "+60%". {1} and {2} are the psychic sensitivity a baseliner and a sanguophage end up with in the full set, such as "50%". The second key is for a sum of zero and has no {0} -->
   <HPWC_PsychicSummary>The full set changes its pilot's psychic sensitivity by {0}, which will leave a baseliner at {1} and a sanguophage at {2}.</HPWC_PsychicSummary>
   <HPWC_PsychicSummaryNone>The full set does not change its pilot's psychic sensitivity, which will leave a baseliner at {1} and a sanguophage at {2}.</HPWC_PsychicSummaryNone>
@@ -134,30 +134,30 @@
   <HPWC_WorkSummaryNone>The pilot can only do the work that all warcasket pilots can do.</HPWC_WorkSummaryNone>
   <HPWC_WorkSummaryNothingBlocked>No work is blocked for warcasket pilots, so there is nothing to enable here.</HPWC_WorkSummaryNothingBlocked>
 
-  <!-- Quest section (Source/1.6/Settings/Settings_QuestPilot.cs, ResearchGateSetting.cs): the sanguophages of Biotech's sanguophage meeting quest and of its crashed sanguophage shuttle quest, and that shuttle's thralls. {0} in every tooltip is the default -->
+  <!-- Quest section (Source/1.6/Settings/Settings_QuestPilot.cs, ResearchGateSetting.cs): the sanguophages of Biotech's sanguophage meeting quest and of its crashed sanguophage shuttle quest, and that shuttle's thralls -->
   <HPWC_SectionQuestPilot>Sanguophages from quests</HPWC_SectionQuestPilot>
   <HPWC_SectionQuestPilotDesc>Sanguophages who come to your colony during a quest can arrive already entombed in a hemophage warcasket. One who joins you will stay in it. The thralls of a crashed shuttle can arrive in lesser warcaskets.</HPWC_SectionQuestPilotDesc>
   <HPWC_QuestResearch>Required research</HPWC_QuestResearch>
-  <HPWC_QuestResearchDesc>The research your colony must finish before any of these sanguophages can arrive in a hemophage warcasket. Default: {0}.</HPWC_QuestResearchDesc>
+  <HPWC_QuestResearchDesc>The research your colony must finish before any of these sanguophages can arrive in a hemophage warcasket.</HPWC_QuestResearchDesc>
   <!-- The first stop of the slider, before the research projects' own names -->
   <HPWC_QuestResearchNone>None</HPWC_QuestResearchNone>
   <!-- The two quests' subheadings, each over its own rows, and their tooltips -->
   <HPWC_QuestMeeting>Sanguophage meeting</HPWC_QuestMeeting>
   <HPWC_QuestMeetingDesc>A quest where a sanguophage leader asks you to host a meeting. If you accept, the leader and the other guests will arrive at your colony and spend several hours in discussion.</HPWC_QuestMeetingDesc>
   <HPWC_QuestMeetingLeader>Leader warcasket chance</HPWC_QuestMeetingLeader>
-  <HPWC_QuestMeetingLeaderDesc>The chance that the leader of a sanguophage meeting will arrive in a hemophage warcasket. Default: {0}.</HPWC_QuestMeetingLeaderDesc>
+  <HPWC_QuestMeetingLeaderDesc>The chance that the leader of a sanguophage meeting will arrive in a hemophage warcasket.</HPWC_QuestMeetingLeaderDesc>
   <HPWC_QuestMeetingGuest>Guest warcasket chance</HPWC_QuestMeetingGuest>
-  <HPWC_QuestMeetingGuestDesc>The chance that each of the other sanguophages at a meeting will arrive in a hemophage warcasket as well. Default: {0}.</HPWC_QuestMeetingGuestDesc>
+  <HPWC_QuestMeetingGuestDesc>The chance that each of the other sanguophages at a meeting will arrive in a hemophage warcasket as well.</HPWC_QuestMeetingGuestDesc>
   <HPWC_QuestShip>Crashed shuttle</HPWC_QuestShip>
   <HPWC_QuestShipDesc>A quest where you can draw a hostile shuttle down to a crash near your colony. Its sanguophage master and thralls will leave the wreck and fight you.</HPWC_QuestShipDesc>
   <HPWC_QuestShipMaster>Master warcasket chance</HPWC_QuestShipMaster>
-  <HPWC_QuestShipMasterDesc>The chance that the sanguophage master of a crashed shuttle will be entombed in a hemophage warcasket, which will make the master much harder to down and capture. Default: {0}.</HPWC_QuestShipMasterDesc>
+  <HPWC_QuestShipMasterDesc>The chance that the sanguophage master of a crashed shuttle will be entombed in a hemophage warcasket, which will make the master much harder to down and capture.</HPWC_QuestShipMasterDesc>
   <HPWC_QuestShipMasterPoints>Master warcasket points</HPWC_QuestShipMasterPoints>
-  <HPWC_QuestShipMasterPointsDesc>The threat points a crashed shuttle quest must be worth before its sanguophage master can arrive in a hemophage warcasket. The storyteller raises threat points with your colonist count and colony wealth. Default: {0}.</HPWC_QuestShipMasterPointsDesc>
+  <HPWC_QuestShipMasterPointsDesc>The threat points a crashed shuttle quest must be worth before its sanguophage master can arrive in a hemophage warcasket. The storyteller raises threat points with your colonist count and colony wealth.</HPWC_QuestShipMasterPointsDesc>
   <!-- The slider's value at 0, where there is no floor -->
   <HPWC_QuestShipMasterPointsNone>None</HPWC_QuestShipMasterPointsNone>
   <!-- 0 is shown as HPWC_Off. The warcaskets are VFE Pirates' own basic sets, each needing its own research -->
   <HPWC_QuestThrallShare>Thrall warcaskets</HPWC_QuestThrallShare>
-  <HPWC_QuestThrallShareDesc>How strong a crashed shuttle quest should be compared to a raid on your colony. If the quest is weaker, some of the master's thralls will arrive in lesser warcaskets you have researched. Default: {0}.</HPWC_QuestThrallShareDesc>
+  <HPWC_QuestThrallShareDesc>How strong a crashed shuttle quest should be compared to a raid on your colony. If the quest is weaker, some of the master's thralls will arrive in lesser warcaskets you have researched.</HPWC_QuestThrallShareDesc>
 
 </LanguageData>

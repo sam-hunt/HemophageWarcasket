@@ -63,7 +63,7 @@ terms are grounded against the Core and Biotech `ChineseSimplified (简体中文
 
 | English | Simplified Chinese | Source |
 |---|---|---|
-| Default: {0}. | 默认：{0}。 | Every sibling tooltip. |
+| Default: {0}. | 默认：{0}。 | Every sibling's checkbox tooltips. |
 | When enabled, … When disabled, … | 启用后，… 禁用后，… | Shipcracker `SCWC_VacuumBurnDesc`, Medic. |
 | enabled / disabled / Off / (default) | 启用 / 禁用 / 关 / （默认） | Medic, Shipcracker. |
 | Enabled work types | 已启用的工作类型 | Medic, Overlord. |

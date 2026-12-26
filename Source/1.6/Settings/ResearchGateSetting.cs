@@ -12,8 +12,7 @@ namespace HemophageWarcasket;
 // default's stop clears it. A saved name this load does not offer is dropped for the default,
 // and a default the def does not offer (another mod's patch) gets a stop of its own after the
 // offered ones, so every value the row can show is a stop the slider can reach. The
-// row's label and tooltip are "HPWC_" + key and that with "Desc", the tooltip's one argument
-// the default's name, as a Tunable's are.
+// row's label and tooltip are "HPWC_" + key and that with "Desc", as a Tunable's are.
 //
 // A row laid out as a Tunable row is, its label in the shared label column, but for the value:
 // a project's name is far wider than a number, so the value column is as wide as the widest
@@ -82,7 +81,7 @@ public sealed class ResearchGateSetting
             valueRect.x - labelRect.xMax - 2f * SliderPad, row.height);
 
         Widgets.DrawHighlightIfMouseover(row);
-        TooltipHandler.TipRegion(row, ("HPWC_" + key + "Desc").Translate(Name(Default)));
+        TooltipHandler.TipRegion(row, ("HPWC_" + key + "Desc").Translate());
 
         string shown = Name(Value);
         if (overrideName == null)

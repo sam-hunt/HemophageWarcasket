@@ -75,7 +75,7 @@ are grounded against the Core and Biotech `Korean (한국어).tar`.
 
 | English | Korean | Source |
 |---|---|---|
-| Default: {0}. | 기본값: {0}. | Every sibling tooltip. |
+| Default: {0}. | 기본값: {0}. | Every sibling's checkbox tooltips. |
 | (default) suffix | ` (기본값)` | Sibling `*_DefaultSuffix`, leading space kept. |
 | enabled / disabled | 켜짐 / 꺼짐 | Medic `MDWC_Enabled` / `MDWC_Disabled`, Overlord `OLWC_WorkOpen` / `OLWC_WorkBlocked`. |
 | Off (slider value) | 없음 | Shipcracker `SCWC_Off`, upstream row. |
