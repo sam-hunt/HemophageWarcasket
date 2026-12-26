@@ -245,6 +245,7 @@ notes for the shim or flow edit this repo owes before continuing.
   window's header, `WORKSHOP_TITLE_KEY`), so translate the two together. A
   language whose description is still owed is a checker warning, an error
   under `--strict`.
+  German has none (in game only).
 
 ## This mod's grounding domain
 

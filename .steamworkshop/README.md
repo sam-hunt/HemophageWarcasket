@@ -8,7 +8,9 @@ RimWorld.
 
 One file per language, named after the RimWorld language folders in
 `1.6/Languages/`. English is the source of truth; the others are
-machine-assisted first passes pending native review. Format:
+machine-assisted first passes pending native review. German has no file: it
+ships in game only and its players get the English page
+(`l10n/workshop.md`). Format:
 
 - Line 1: the Workshop title for that language
 - Line 2: blank
