@@ -13,7 +13,12 @@ namespace HemophageWarcasket;
 // say why the three of them leave a sanguophage psychically deaf. Every row runs as far above
 // zero as below it, from a piece that deafens a baseliner alone to one that doubles their
 // sensitivity, so a player can drop the deafness or turn it into a bonus. The summary gives
-// the three rows' sum, the full set's. The header's icon follows that sum, as what the full
+// the three rows' sum, the full set's, signed as an offset, and what it leaves a baseliner
+// and a sanguophage with: a bare percentage after "by" reads as a multiplier, and the two
+// results are what the player is choosing. The sanguophage's is worked from the offsets and
+// factors of the genes Biotech's xenotype def lists, read when the defaults are, so it
+// follows whatever the loaded mods make of that xenotype; it is a figure for the summary,
+// and no mechanic reads the xenotype. The header's icon follows the sum, as what the full
 // set leaves a baseliner's 100% at: Biotech's psychically deaf gene's at 0% or under, its
 // psychically dull gene's short of 100%, and from there up its psy-sensitive gene's, the one
 // the sanguophage carries. Each is read off its gene def at draw time: a vanilla texture, which
@@ -55,6 +60,10 @@ public partial class HemophageWarcasketSettings
     public readonly Tunable psychicHelmet = PsychicSlider("PsychicHelmet");
 
     private PsychicPiece[] psychicPieces;
+
+    // What the sanguophage xenotype's genes add to PsychicSensitivity and multiply it by.
+    private float sanguophagePsychicOffset;
+    private float sanguophagePsychicFactor = 1f;
 
     private static bool psychicWarned;
     private static bool descriptionCacheSought;
@@ -110,6 +119,13 @@ public partial class HemophageWarcasketSettings
             new PsychicPiece(psychicShoulders, PadsDefName, "the shoulders"),
             new PsychicPiece(psychicHelmet, HelmetDefName, "the helmet"),
         ];
+        sanguophagePsychicOffset = 0f;
+        sanguophagePsychicFactor = 1f;
+        foreach (GeneDef gene in XenotypeDefOf.Sanguophage?.genes ?? [])
+        {
+            sanguophagePsychicOffset += gene.statOffsets.GetStatOffsetFromList(StatDefOf.PsychicSensitivity);
+            sanguophagePsychicFactor *= gene.statFactors.GetStatFactorFromList(StatDefOf.PsychicSensitivity);
+        }
         string missing = null;
         foreach (PsychicPiece piece in psychicPieces)
         {
@@ -175,14 +191,16 @@ public partial class HemophageWarcasketSettings
         return DefDatabase<GeneDef>.GetNamedSilentFail(gene)?.Icon;
     }
 
-    // What the section's rows amount to: the full set's total, as one it lowers the pilot's
-    // sensitivity by, raises it by or leaves alone.
+    // What the section's rows amount to: the full set's total and the sensitivity it leaves a
+    // baseliner and a sanguophage. One key for a total and one for none, which names no
+    // offset.
     private string PsychicSummary()
     {
         int total = PsychicTotal();
-        if (total == 0)
-            return "HPWC_PsychicSummaryNone".Translate();
-        return (total < 0 ? "HPWC_PsychicSummaryLower" : "HPWC_PsychicSummaryRaise").Translate(Percent(Mathf.Abs(total)));
+        string baseliner = Percent(PsychicOutlook.Net(total, 0f, 1f));
+        string sanguophage = Percent(PsychicOutlook.Net(total, sanguophagePsychicOffset, sanguophagePsychicFactor));
+        return (total == 0 ? "HPWC_PsychicSummaryNone" : "HPWC_PsychicSummary")
+            .Translate(SignedPercent(total), baseliner, sanguophage);
     }
 
     private static void ClearDescriptionCache(ThingDef def)

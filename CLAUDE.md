@@ -123,7 +123,8 @@ points, and the order the two groups of thralls are offered them in. `PilotTacti
 what a pilot the player does not control decides: when the rush runs, which strike is worth one
 of the pads' few and what hemogen the AI may spend on an ability. `PsychicOffsetTests`, the
 sixth to run game code, holds the private field the psychic settings clear by name to the
-game's 1.6 assembly.
+game's 1.6 assembly, and what their summary says the full set leaves a baseliner and a
+sanguophage with.
 
 ## Layout
 
