@@ -30,11 +30,11 @@
     is all or nothing because the genes' effects are: a factor and a thought that are either
     on or off. blocksSunlight is the settings' switch.
 
-    Pyrophobia: the PyrophobiaReliefExtension lets half of the fire terror breaks of
+    Pyrophobia: the PyrophobiaReliefExtension lets a quarter of the fire terror breaks of
     Biotech's FireTerror gene through (Source/1.6/Apparel/PyrophobiaRelief.cs has the
-    mechanic), which doubles the gene's mean time near a fire from 0.1 days to 0.2, about
-    100 seconds at normal speed to about 200. The pilot is as afraid as ever and slower to
-    bolt, for being harder to burn. It sits on the helmet as the set's most fireproof piece
+    mechanic), which takes the gene's mean time near a fire from 0.1 days to 0.4, about
+    100 seconds at normal speed to about 400. The pilot is as afraid as ever and much slower
+    to bolt, for being harder to burn. It sits on the helmet as the set's most fireproof piece
     and beside the visor's other protection. breakChanceFactor is the settings' slider, down
     to 0 for a pilot who never bolts.
 
@@ -114,7 +114,7 @@
         <blocksSunlight>true</blocksSunlight>
       </li>
       <li Class="HemophageWarcasket.PyrophobiaReliefExtension">
-        <breakChanceFactor>0.5</breakChanceFactor>
+        <breakChanceFactor>0.25</breakChanceFactor>
       </li>
     </modExtensions>
   </VFEPirates.WarcasketDef>

@@ -18,6 +18,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The helmet now lets a pyrophobic pilot flee from fire a quarter as often as normal by default, down from half
+
 ## [1.1.0] - 2026-11-24
 
 ### Added

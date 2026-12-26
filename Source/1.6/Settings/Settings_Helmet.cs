@@ -20,8 +20,9 @@ public partial class HemophageWarcasketSettings
 
     // The share of a pyrophobic pilot's fire terror breaks that still happen, from none to
     // all of them. Shown as a chance so that lower reads as calmer, where the mean time
-    // between breaks it stands for would read the other way.
-    public readonly Tunable helmetPyrophobia = new("HelmetPyrophobia", 0f, 100f, 10f, Percent);
+    // between breaks it stands for would read the other way. Steps of 5, which the def's
+    // quarter is a stop of, so a moved slider can come back to its default.
+    public readonly Tunable helmetPyrophobia = new("HelmetPyrophobia", 0f, 100f, 5f, Percent);
 
     private void ExposeHelmetSettings()
     {
