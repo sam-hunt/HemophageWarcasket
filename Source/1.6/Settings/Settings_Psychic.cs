@@ -19,10 +19,13 @@ namespace HemophageWarcasket;
 // factors of the genes Biotech's xenotype def lists, read when the defaults are, so it
 // follows whatever the loaded mods make of that xenotype; it is a figure for the summary,
 // and no mechanic reads the xenotype. The header's icon follows the sum, as what the full
-// set leaves a baseliner's 100% at: Biotech's psychically deaf gene's at 0% or under, its
-// psychically dull gene's short of 100%, and from there up its psy-sensitive gene's, the one
-// the sanguophage carries. Each is read off its gene def at draw time: a vanilla texture, which
-// a play-data reload leaves alone, on a def that reload replaces.
+// set leaves a baseliner's 100% at, on the four genes of Biotech's psychic ability spectrum,
+// the only psychic sensitivity levels vanilla draws (its traits carry no icon): the
+// psychically deaf gene's at 0% or under, the psychically dull gene's short of 100%, the
+// psy-sensitive gene's from there up, the one the sanguophage carries, and the super
+// psy-sensitive gene's from the 140% that gene gives a baseliner. Each is read off its gene
+// def at draw time: a vanilla texture, which a play-data reload leaves alone, on a def that
+// reload replaces.
 //
 // The section needs the three piece defs alone, so it stands while the abilities' defs are
 // missing. A piece whose entry another mod's patch has removed has no field to write: its row
@@ -47,6 +50,10 @@ public partial class HemophageWarcasketSettings
     private const string PsychicDeafGeneDefName = "PsychicAbility_Deaf";
     private const string PsychicDullGeneDefName = "PsychicAbility_Dull";
     private const string PsychicSensitiveGeneDefName = "PsychicAbility_Enhanced";
+    private const string PsychicSuperSensitiveGeneDefName = "PsychicAbility_Extreme";
+
+    // The super psy-sensitive gene's own offset, in percent: the total its icon starts at.
+    private const float PsychicSuperSensitiveTotal = 40f;
 
     // ThingDef's private cache of DescriptionDetailed, a string.
     public const string DescriptionCacheFieldName = "descriptionDetailedCached";
@@ -187,7 +194,8 @@ public partial class HemophageWarcasketSettings
     {
         string gene = total <= -PercentScale ? PsychicDeafGeneDefName
             : total < 0 ? PsychicDullGeneDefName
-            : PsychicSensitiveGeneDefName;
+            : total < PsychicSuperSensitiveTotal ? PsychicSensitiveGeneDefName
+            : PsychicSuperSensitiveGeneDefName;
         return DefDatabase<GeneDef>.GetNamedSilentFail(gene)?.Icon;
     }
 
