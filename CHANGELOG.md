@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-27
+
 ### Added
 
 - Mod settings for how much each piece of the set lowers or raises the pilot's psychic sensitivity
@@ -25,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - The helmet now lets a pyrophobic pilot flee from fire a quarter as often as normal by default, down from half
+- Slider tooltips in the mod settings no longer repeat the default value
 
 ## [1.1.0] - 2026-11-24
 
@@ -54,6 +57,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Vanilla Races Expanded - Sanguophage support
 - Machine-assisted translations for nine languages
 
-[Unreleased]: https://github.com/sam-hunt/HemophageWarcasket/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/sam-hunt/HemophageWarcasket/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/sam-hunt/HemophageWarcasket/releases/tag/v1.2.0
 [1.1.0]: https://github.com/sam-hunt/HemophageWarcasket/releases/tag/v1.1.0
 [1.0.0]: https://github.com/sam-hunt/HemophageWarcasket/releases/tag/v1.0.0
