@@ -19,8 +19,8 @@ Where each mechanic lives:
   and pyrophobia relief (`Apparel/PyrophobiaRelief.cs`, with its one).
 - **The pilot's work**: the trait's rule (`Traits/WorkProfile.cs`) and the startup that mirrors
   it (`Startup.cs`).
-- **The settings window** (`Settings/`): a section for each piece's mechanic, one for the work
-  and one for the quests' sanguophages.
+- **The settings window** (`Settings/`): a section for each piece's mechanic, one for the
+  pieces' psychic sensitivity, one for the work and one for the quests' sanguophages.
 - **The mask that keeps the set off generated pawns**: `Utilities/ListMask.cs`, with its patch.
 - **The quests' sanguophages who arrive in the set, and the crashed shuttle's thralls who
   arrive in a lesser one**: the rules (`Quests/`) and their two patches.

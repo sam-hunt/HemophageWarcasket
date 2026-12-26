@@ -18,7 +18,9 @@
     +0.2), which the sanguophage carries. The armor and the helmet take the tier's -0.5 each,
     and no VFEP shoulder pads take any, so the full set leaves a sanguophage at 0, psychically
     deaf, as the tier's full sets leave a baseliner. A pilot without the gene lands below 0,
-    which the stat's minValue 0 clamps.
+    which the stat's minValue 0 clamps. Each piece's offset is a settings slider
+    (Source/1.6/Settings/Settings_Psychic.cs has the range), so a player can drop the
+    deafness or turn it into a bonus.
 
     HemogenGainFactor +0.25 is the pads' reward for the drain, beside the tier's two offsets
     and the psychic one, and the number Biotech's hemogen amplifier gives. It has no hardware

@@ -9,7 +9,7 @@ namespace HemophageWarcasket;
 // The set's mod settings: the window frame, the ExposeData / LoadDefaultsFromDefs / ApplyToDefs /
 // ResetToDefaults fan-out, the value formats and the shared row helpers. The class is split
 // across Settings_<Section>.cs partials, one per window section (the hemogen rush, Dismember,
-// the helmet, the pilot's work and the quests' sanguophages), each owning
+// the helmet, the set's psychic sensitivity, the pilot's work and the quests' sanguophages), each owning
 // its fields, scribe entries, def-backed defaults, apply, reset and draw, so a setting is a one-file edit; each partial's header lists the def fields it
 // writes. Each setting overrides a def field, written onto the def by ApplyToDefs (at startup,
 // then whenever the window closes), so every reader of those fields, vanilla's and VEF's
@@ -18,7 +18,7 @@ namespace HemophageWarcasket;
 // and with none.
 //
 // The two ability sections and the helmet's
-// write through def handles found by name (TryGetDefs), all or nothing, the pads' strike pool among them; the work section and the quests' need none
+// write through def handles found by name (TryGetDefs), all or nothing, the pads' strike pool among them; the psychic section, the work section and the quests' need none
 // of them and stand when they are missing. Each ability section's header carries the ability's own icon, read off
 // the def at draw time: VEF resolves def.icon late in loading, and a play-data reload replaces
 // the def and its texture together.
@@ -26,6 +26,7 @@ public partial class HemophageWarcasketSettings : ModSettings
 {
     private const string RushDefName = "HPWC_HemogenRush";
     private const string DismemberDefName = "HPWC_Dismember";
+    private const string ArmorDefName = "HPWC_Warcasket_Hemophage";
     private const string PadsDefName = "HPWC_WarcasketShoulders_Hemophage";
     private const string HelmetDefName = "HPWC_WarcasketHelmet_Hemophage";
 
@@ -89,6 +90,7 @@ public partial class HemophageWarcasketSettings : ModSettings
         ExposeRushSettings();
         ExposeDismemberSettings();
         ExposeHelmetSettings();
+        ExposePsychicSettings();
         ExposeWorkSettings();
         ExposeQuestPilotSettings();
     }
@@ -99,6 +101,7 @@ public partial class HemophageWarcasketSettings : ModSettings
     {
         LoadWorkDefaults();
         LoadQuestPilotDefaults();
+        LoadPsychicDefaults();
         abilityDefaultsLoaded = TryGetDefs(out Defs defs);
         if (!abilityDefaultsLoaded)
             return;
@@ -107,12 +110,13 @@ public partial class HemophageWarcasketSettings : ModSettings
         LoadHelmetDefaults(defs);
     }
 
-    // The work profile and the quests' sanguophages go first: they need none of the abilities'
-    // defs, so a saved choice still holds while those are missing.
+    // The work profile, the quests' sanguophages and the psychic offsets go first: they need
+    // none of the abilities' defs, so a saved choice still holds while those are missing.
     public void ApplyToDefs()
     {
         ApplyWorkToDefs();
         ApplyQuestPilotToDefs();
+        ApplyPsychicToDefs();
         if (!abilityDefaultsLoaded || !TryGetDefs(out Defs defs))
             return;
         ApplyRushToDefs(defs);
@@ -127,6 +131,7 @@ public partial class HemophageWarcasketSettings : ModSettings
         ResetRushSettings();
         ResetDismemberSettings();
         ResetHelmetSettings();
+        ResetPsychicSettings();
         ResetWorkSettings();
         ResetQuestPilotSettings();
     }
@@ -162,6 +167,7 @@ public partial class HemophageWarcasketSettings : ModSettings
         {
             SummaryRow(listing, () => "HPWC_SettingsUnavailable".Translate());
         }
+        DrawPsychicSection(listing);
         DrawWorkSection(listing);
         DrawQuestPilotSection(listing);
         listing.Gap(SectionGap);

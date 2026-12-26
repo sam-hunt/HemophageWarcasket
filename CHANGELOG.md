@@ -18,6 +18,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Mod settings for how much each piece of the set lowers or raises the pilot's psychic sensitivity
+
 ### Changed
 
 - The helmet now lets a pyrophobic pilot flee from fire a quarter as often as normal by default, down from half

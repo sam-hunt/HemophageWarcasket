@@ -16,7 +16,8 @@
     PsychicSensitivity -0.5, ToxicResistance 0.5, SlaveSuppressionOffset 0.1,
     VacuumResistance 0.7 and uiIconScale 1.25 are the same on all five of VFEP's spacer
     helmets. Insulation 10 / 10 is three of the five's (Controller, Sarcophagus, Brute; the
-    Siegebreaker's and the Guardian's are 5 / 2).
+    Siegebreaker's and the Guardian's are 5 / 2). The PsychicSensitivity offset is the
+    settings' slider, as on every piece (the pads' header has the three's sum).
 
     Cost: ComponentSpacer 4 is the tier's price for a helmet with a function of its own (the
     Controller's and the Brute's, where the other three take 2), here the visor's two.

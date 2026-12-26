@@ -8,7 +8,7 @@ using Xunit;
 
 namespace HemophageWarcasket.Tests;
 
-// The def fields the ability, helmet and quest settings read their defaults from and write back
+// The def fields the ability, helmet, psychic and quest settings read their defaults from and write back
 // onto, read off the XML. The settings find the abilities' and the helmet's by name at startup,
 // all or nothing (HemophageWarcasketSettings.TryGetDefs): with one missing, the game logs a
 // single warning and the settings window drops those sections, which no build or boot fails on.
@@ -115,6 +115,23 @@ public class SettingsTargetTests
         XElement relief = helmet.Element("modExtensions")!.Elements("li")
             .Single(li => (string?)li.Attribute("Class") == "HemophageWarcasket.PyrophobiaReliefExtension");
         AssertHas(relief, "breakChanceFactor");
+    }
+
+    // Each piece's psychic row writes the PsychicSensitivity entry of its def's
+    // equippedStatOffsets and is left out of the window without one. The shipped value is a
+    // stop of the row, whole steps of 5% within 100% either way, so a moved slider can come
+    // back to its default.
+    [Theory]
+    [InlineData("Warcasket_Hemophage.xml", "HPWC_Warcasket_Hemophage")]
+    [InlineData("WarcasketShoulders_Hemophage.xml", "HPWC_WarcasketShoulders_Hemophage")]
+    [InlineData("WarcasketHelmet_Hemophage.xml", "HPWC_WarcasketHelmet_Hemophage")]
+    public void Piece_HasThePsychicOffsetItsSettingWrites(string file, string defName)
+    {
+        XElement offsets = Def("ThingDefs_Misc", file, defName).Element("equippedStatOffsets")!;
+        AssertHas(offsets, "PsychicSensitivity");
+        decimal percent = (decimal)offsets.Element("PsychicSensitivity")! * 100m;
+        Assert.InRange(percent, -100m, 100m);
+        Assert.Equal(0m, percent % 5m);
     }
 
     // requiredResearch is left out: it is absent while the default is no requirement.

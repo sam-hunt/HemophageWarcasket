@@ -88,7 +88,8 @@ severities pinned in `.editorconfig`): fix the code, not the severity.
 `Tests/1.6/` is a headless xUnit (net472) suite, never shipped: `dotnet test
 Tests/1.6/HemophageWarcasket.Tests.csproj` (vstest hosts it through mono on Linux/WSL). Seven
 files touch no game type, so they run anywhere; `WorkProfileTests`,
-`DismemberTargetTests`, `DismemberDrainTests`, `TunableTests` and `QuestPilotTests` run game code and so need the
+`DismemberTargetTests`, `DismemberDrainTests`, `TunableTests`, `QuestPilotTests` and
+`PsychicOffsetTests` run game code and so need the
 game's real 1.6 runtime DLLs (`RIMWORLD_MANAGED_1_6`, a 1.6 install, or the frozen copy at
 `~/.local/share/RimWorld-1.6/Managed`; the csproj documents the lookup), failing without them
 while the build stays green. The first holds the work trait's rule: which work types the
@@ -109,7 +110,7 @@ which only the `About/ModIcon.png` load keeps alive across a play-data reload); 
 supplies (an unknown one is an error only when the line is first written in game) and every
 Dismember line to one of the strike's two outcomes;
 `SettingsTargetTests` holds the ability defs, the pads' strike pool, the helmet's two
-extensions and the armor's quest extension to the fields the settings write (a missing one drops those sections from the window
+extensions, each piece's psychic sensitivity offset and the armor's quest extension to the fields the settings write (a missing one drops those sections, or that piece's psychic row, from the window
 with one warning), and the two abilities and the pads to the ticking an AI pilot's use runs on. `ListMaskTests` holds the two halves of keeping the set off generated
 pawns: the mask that hides the parts from VFEP's slot fill, and the parts' absent apparel tags.
 `QuestPilotTests`, the fifth to run game code, holds the exception, the quests' sanguophages:
@@ -120,7 +121,9 @@ two vanilla quest roots the patches bind by name to the game's 1.6 assembly. `Th
 holds how many of the crashed shuttle's thralls a quest dresses and in which set, by its threat
 points, and the order the two groups of thralls are offered them in. `PilotTacticsTests` holds
 what a pilot the player does not control decides: when the rush runs, which strike is worth one
-of the pads' few and what hemogen the AI may spend on an ability.
+of the pads' few and what hemogen the AI may spend on an ability. `PsychicOffsetTests`, the
+sixth to run game code, holds the private field the psychic settings clear by name to the
+game's 1.6 assembly.
 
 ## Layout
 

@@ -24,7 +24,8 @@
       Sarcophagus). Siegebreaker's 2.5 and the Brute's 5.0 are their specialties. The bubble
       is the tier's plain one, blocking ranged attacks only.
     - PsychicSensitivity -0.5, ToxicResistance 0.5, SlaveSuppressionOffset 0.3 and
-      VacuumResistance 0.2, the same on all five.
+      VacuumResistance 0.2, the same on all five. The PsychicSensitivity offset is the
+      settings' slider, as on every piece (the pads' header has the three's sum).
     - costList ComponentSpacer 6 / Plasteel 145 / Uranium 50, the Siegebreaker's and the
       Sarcophagus's. The components are VFEP's tech-complexity dial (Brute 4, Controller 12),
       the plasteel runs 145 to 200 across the tier. DevilstrandCloth 50 pays for the heat
