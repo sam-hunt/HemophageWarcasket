@@ -58,6 +58,7 @@ here restates the upstream rows; a VFEP term is changed there first.
 | warcasket (the trait label) | броня мертвеца | Upstream trait row. |
 | reportString / jobReportString | `отрывает конечность у TargetA` / `отрывает конечность`; the rush `применяет способность «{0}»` | Core `JobDef` report strings: third person present, lowercase, no period; `у TargetA` as the combat packs' `у [RECIPIENT_definite]`. |
 | the rumor frame (paragraph 2) | Одни считают, что ... Другие же верят в то, что ... | Biotech `Sanguophage.description` `Многие считают их легендой ... Другие же верят в то, что гемофаги тайно правят ...`; `управляли` echoes its `правят`. |
+| psychic sensitivity / baseliner (the settings' psychic section) | Психочувствительность / первозданный человек | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## The combat log
 

@@ -60,6 +60,7 @@ there first.
 | research (required) / None (slider stop) | Forschung, `Erforderliche Forschung` / Nichts | Core `Research.label`; Core Keyed `None` = Nichts, per the upstream table. |
 | intellectual work (trait's last clause) | `aber weiterhin intellektuell arbeiten` | Core Keyed `WorkTagIntellectual` = Intellekt and `AllowBookIntellectual.description` "intellektuelle Kenntnisse"; shaped like Medic's `aber weiterhin als Arzt arbeiten`. |
 | down (a pawn) / capture | zu Boden bringen / einfangen | Core `PainShockThreshold.description` "zu Boden geht"; Biotech `SanguophageShip` "einzufangen". |
+| psychic sensitivity / baseliner (the settings' psychic section) | Mentale Sensibilität / normaler Mensch | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText`; the label `Normal` does not stand alone in a sentence |
 
 ## Combat log (`DefInjected/RulePackDef/Combat_Dismember.xml`)
 

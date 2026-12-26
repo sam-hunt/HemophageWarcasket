@@ -63,6 +63,7 @@ zh-Hans 血原质 and its own sanguophage, bloodfeed and thrall words).
 | the work summary's `{0}` (work types' short labels) | 駕駛員可以擔任{0}，… | Core `WorkTypeDef` `labelShort`s are person nouns (研究員, 鍛造師, 醫生), so Overlord's 擔任{0} frame. |
 | job report / ability job report | 扯下TargetA的肢體 / 扯下肢體 | Bare verb phrase, no 。, per the upstream JobDef rule. |
 | the generation and series paragraphs | 第十代戰棺出自一項政府計畫，… / 噬血型系列以駕駛員的血原為動力。… | This mod's prose, byte-identical across the three descriptions; the full text is `1.6/Languages/ChineseTraditional/DefInjected/ThingDef/Apparel_Hemophage.xml`. The 10th-generation sentence follows Medic's shipped rendering of the same facts. |
+| psychic sensitivity / baseliner (the settings' psychic section) | 心靈敏感度 / 一般人類 | Core `PsychicSensitivity.label`; Biotech `Baseliner.label`, `Genie.description` |
 
 ## Ported from the siblings
 

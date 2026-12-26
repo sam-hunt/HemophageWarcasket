@@ -59,6 +59,7 @@ stats. A VFEP term is changed upstream first.
 | Will only wound / May only wound | Ne fera que blesser / Pourrait ne faire que blesser | Sits beside Core Keyed `WillKill` `Va tuer` in the same tooltip. |
 | confirm dialogs | `Le coup arrachera la tête à {PAWN_nameDef}, ce qui sera fatal pour {PAWN_objective}.\n\nÊtes-vous sûr ?`; `Extraire de l'hémogène de {PAWN_nameDef} après le coup sera fatal pour {PAWN_objective}.\n\nÊtes-vous sûr ?` | Biotech Keyed `WarningPawnWillDieFromBloodfeeding` (`Se nourrir sur {PAWN_nameDef} ... tuera.\n\nÊtes-vous sûr ?`). Its `{PAWN_gender ? le : la : le/la} tuera` cannot carry `{PAWN_objective}`, which the checker requires, so the objective sits after `pour` as vanilla places it after a preposition (`avec {1_objective}`). |
 | combat log | `[INITIATOR_definite] a arraché [recipient_part0_definite] à [RECIPIENT_definite].` and five like it | Core `RulePacks_CombatMelee` (`en visant [recipient_part0_definite]`); the entry supplies `recipient_part0_definite` (`PlayLogEntryUtility.RulesForDamagedParts`, 1.6), and Core's `WordInfo/Gender` lists the part labels (`tête`, `jambe gauche` f., `bras gauche` m.). The owner is a dative (`à`, `lui`), never `de [RECIPIENT_definite]`; `[RECIPIENT_possessive]` is dropped as upstream says. |
+| psychic sensitivity / baseliner (the settings' psychic section) | Sensibilité psychique / humain de base | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## Ported from the siblings
 

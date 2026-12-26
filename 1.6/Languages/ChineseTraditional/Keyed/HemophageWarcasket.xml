@@ -178,6 +178,29 @@
   <!-- EN: How often a pilot with the pyrophobia gene will flee in terror from a nearby fire, compared to normal. At 0%, the pilot will never flee from fire. -->
   <HPWC_HelmetPyrophobiaDesc>與平時相比，帶有「畏火」基因的駕駛員因附近起火而驚恐逃離的頻率。設為0%時，駕駛員永遠不會逃離火場。</HPWC_HelmetPyrophobiaDesc>
 
+  <!-- Psychic sensitivity section (Source/1.6/Settings/Settings_Psychic.cs): one row for each piece of the set, labeled by the piece -->
+  <!-- EN: Psychic sensitivity -->
+  <HPWC_SectionPsychic>心靈敏感度</HPWC_SectionPsychic>
+  <!-- EN: Each piece of the hemophage warcasket changes the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. -->
+  <HPWC_SectionPsychicDesc>噬血型戰棺的每個部件都會改變駕駛員的心靈敏感度。數值低於零時，駕駛員對心靈影響會變得遲鈍，高於零時則會更加敏感。</HPWC_SectionPsychicDesc>
+  <!-- EN: Torso -->
+  <HPWC_PsychicArmor>裝甲主體</HPWC_PsychicArmor>
+  <!-- EN: How much the torso of the hemophage warcasket will raise or lower its pilot's psychic sensitivity. -->
+  <HPWC_PsychicArmorDesc>噬血型戰棺的裝甲主體讓駕駛員心靈敏感度提高或降低的幅度。</HPWC_PsychicArmorDesc>
+  <!-- EN: Shoulders -->
+  <HPWC_PsychicShoulders>護肩</HPWC_PsychicShoulders>
+  <!-- EN: How much the hemophage warcasket shoulders will raise or lower the pilot's psychic sensitivity. -->
+  <HPWC_PsychicShouldersDesc>噬血型戰棺護肩讓駕駛員心靈敏感度提高或降低的幅度。</HPWC_PsychicShouldersDesc>
+  <!-- EN: Helmet -->
+  <HPWC_PsychicHelmet>頭盔</HPWC_PsychicHelmet>
+  <!-- EN: How much the hemophage warcasket helmet will raise or lower the pilot's psychic sensitivity. -->
+  <HPWC_PsychicHelmetDesc>噬血型戰棺頭盔讓駕駛員心靈敏感度提高或降低的幅度。</HPWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-120%" or "+60%". {1} and {2} are the psychic sensitivity a baseliner and a sanguophage end up with in the full set, such as "50%". The second key is for a sum of zero and has no {0} -->
+  <!-- EN: The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1} and a sanguophage at {2}. -->
+  <HPWC_PsychicSummary>整套戰棺會讓駕駛員的心靈敏感度變化{0}，一般人類最終為{1}，噬血者最終為{2}。</HPWC_PsychicSummary>
+  <!-- EN: The full set does not change its pilot's psychic sensitivity, leaving a baseliner at {1} and a sanguophage at {2}. -->
+  <HPWC_PsychicSummaryNone>整套戰棺不會改變駕駛員的心靈敏感度，一般人類仍為{1}，噬血者仍為{2}。</HPWC_PsychicSummaryNone>
+
   <!-- Work section (Source/1.6/Settings/Settings_Work.cs, WorkSetting.cs). The boxes are the game's own work types -->
   <!-- EN: Enabled work types -->
   <HPWC_SectionWork>已啟用的工作類型</HPWC_SectionWork>

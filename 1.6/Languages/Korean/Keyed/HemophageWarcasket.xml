@@ -178,6 +178,29 @@
   <!-- EN: How often a pilot with the pyrophobia gene will flee in terror from a nearby fire, compared to normal. At 0%, the pilot will never flee from fire. -->
   <HPWC_HelmetPyrophobiaDesc>불 공포증 유전자가 있는 조종사가 근처의 불을 보고 겁에 질려 달아나는 빈도를 평소와 견준 값입니다. 0%로 설정하면 조종사는 절대 불에서 도망치지 않습니다.</HPWC_HelmetPyrophobiaDesc>
 
+  <!-- Psychic sensitivity section (Source/1.6/Settings/Settings_Psychic.cs): one row for each piece of the set, labeled by the piece -->
+  <!-- EN: Psychic sensitivity -->
+  <HPWC_SectionPsychic>정신 감응력</HPWC_SectionPsychic>
+  <!-- EN: Each piece of the hemophage warcasket changes the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. -->
+  <HPWC_SectionPsychicDesc>헤모파지 워캐스킷의 각 부위는 착용한 조종사의 정신 감응력을 변화시킵니다. 설정값이 0보다 낮으면 조종사가 정신적 영향에 둔감해지고, 0보다 높으면 더 민감해집니다.</HPWC_SectionPsychicDesc>
+  <!-- EN: Torso -->
+  <HPWC_PsychicArmor>몸통</HPWC_PsychicArmor>
+  <!-- EN: How much the torso of the hemophage warcasket will raise or lower its pilot's psychic sensitivity. -->
+  <HPWC_PsychicArmorDesc>헤모파지 워캐스킷의 몸통이 조종사의 정신 감응력을 높이거나 낮추는 정도입니다.</HPWC_PsychicArmorDesc>
+  <!-- EN: Shoulders -->
+  <HPWC_PsychicShoulders>어깨</HPWC_PsychicShoulders>
+  <!-- EN: How much the hemophage warcasket shoulders will raise or lower the pilot's psychic sensitivity. -->
+  <HPWC_PsychicShouldersDesc>헤모파지 워캐스킷 어깨가 조종사의 정신 감응력을 높이거나 낮추는 정도입니다.</HPWC_PsychicShouldersDesc>
+  <!-- EN: Helmet -->
+  <HPWC_PsychicHelmet>헬멧</HPWC_PsychicHelmet>
+  <!-- EN: How much the hemophage warcasket helmet will raise or lower the pilot's psychic sensitivity. -->
+  <HPWC_PsychicHelmetDesc>헤모파지 워캐스킷 헬멧이 조종사의 정신 감응력을 높이거나 낮추는 정도입니다.</HPWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-120%" or "+60%". {1} and {2} are the psychic sensitivity a baseliner and a sanguophage end up with in the full set, such as "50%". The second key is for a sum of zero and has no {0} -->
+  <!-- EN: The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1} and a sanguophage at {2}. -->
+  <HPWC_PsychicSummary>세트를 모두 착용하면 조종사의 정신 감응력이 {0}만큼 변합니다. 최종 수치는 일반인이 {1}, 생귀오파지가 {2}입니다.</HPWC_PsychicSummary>
+  <!-- EN: The full set does not change its pilot's psychic sensitivity, leaving a baseliner at {1} and a sanguophage at {2}. -->
+  <HPWC_PsychicSummaryNone>세트를 모두 착용해도 조종사의 정신 감응력은 변하지 않습니다. 최종 수치는 일반인이 {1}, 생귀오파지가 {2}입니다.</HPWC_PsychicSummaryNone>
+
   <!-- Work section (Source/1.6/Settings/Settings_Work.cs, WorkSetting.cs). The boxes are the game's own work types -->
   <!-- EN: Enabled work types -->
   <HPWC_SectionWork>활성화된 작업 유형</HPWC_SectionWork>

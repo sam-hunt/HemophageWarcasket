@@ -58,6 +58,7 @@ terms are grounded against the Core and Biotech `ChineseSimplified (简体中文
 | melee damage factor / move speed | 近战伤害系数 / 移动速度 | Core `MeleeDamageFactor.label`, `MoveSpeed.label`. |
 | rumor frame (paragraph 2) | 有些人认为…… 也有人猜测…… | Biotech's own sanguophage xenotype description (有些人认为他们数量少到无关紧要，有些则猜测他们可能已经在暗中掌控了数个人类文明); the shipped second rumor opens 也有人猜测 where Biotech says 有些则猜测. |
 | paragraphs 2 and 3 | 第十代战棺出自一项政府项目…… / 噬血型以驾驶员的血原质为动力…… | This mod's prose, byte-identical across the three descriptions; the opening sentences of paragraph 2 follow Medic's shipped telling of the same program. Full text in `1.6/Languages/ChineseSimplified/DefInjected/ThingDef/Apparel_Hemophage.xml`. |
+| psychic sensitivity / baseliner (the settings' psychic section) | 心灵敏感度 / 智人种 | Core `PsychicSensitivity.label`; Biotech `Baseliner.label` |
 
 ## Ported from the siblings
 

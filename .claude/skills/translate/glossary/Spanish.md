@@ -59,6 +59,7 @@ there first.
 | the warcasket-chance rows | Ataúd de guerra del líder / de los invitados / del maestro, Ataúdes de guerra de los sanguiesclavos, Puntos de amenaza del maestro | Shortened: the row shows a percentage and the subheading names the quest, and `Probabilidad de ataúd de guerra del líder` stacks four `de`. |
 | required research / None | Investigación necesaria / Ninguna (research) and Ninguno (threat points) | Core `None` Ninguno, agreeing with the row's noun. |
 | entombed | sepultado en | Upstream. |
+| psychic sensitivity / baseliner (the settings' psychic section) | Sensibilidad psíquica / humano básico | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## Ported from the siblings
 

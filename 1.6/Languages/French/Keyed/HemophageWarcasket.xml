@@ -178,6 +178,29 @@
   <!-- EN: How often a pilot with the pyrophobia gene will flee in terror from a nearby fire, compared to normal. At 0%, the pilot will never flee from fire. -->
   <HPWC_HelmetPyrophobiaDesc>La fréquence à laquelle un pilote porteur du gène de pyrophobie fuit de terreur un feu proche, par rapport à la normale. À 0%, le pilote ne fuit jamais le feu.</HPWC_HelmetPyrophobiaDesc>
 
+  <!-- Psychic sensitivity section (Source/1.6/Settings/Settings_Psychic.cs): one row for each piece of the set, labeled by the piece -->
+  <!-- EN: Psychic sensitivity -->
+  <HPWC_SectionPsychic>Sensibilité psychique</HPWC_SectionPsychic>
+  <!-- EN: Each piece of the hemophage warcasket changes the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. -->
+  <HPWC_SectionPsychicDesc>Chaque pièce du warcasket hémophage modifie la sensibilité psychique du pilote qui la porte. En dessous de zéro, la pièce rend le pilote moins sensible aux effets psychiques. Au-dessus de zéro, elle le rend plus sensible.</HPWC_SectionPsychicDesc>
+  <!-- EN: Torso -->
+  <HPWC_PsychicArmor>Torse</HPWC_PsychicArmor>
+  <!-- EN: How much the torso of the hemophage warcasket will raise or lower its pilot's psychic sensitivity. -->
+  <HPWC_PsychicArmorDesc>De combien le torse du warcasket hémophage augmente ou réduit la sensibilité psychique du pilote.</HPWC_PsychicArmorDesc>
+  <!-- EN: Shoulders -->
+  <HPWC_PsychicShoulders>Épaulières</HPWC_PsychicShoulders>
+  <!-- EN: How much the hemophage warcasket shoulders will raise or lower the pilot's psychic sensitivity. -->
+  <HPWC_PsychicShouldersDesc>De combien les épaulières de warcasket hémophage augmentent ou réduisent la sensibilité psychique du pilote.</HPWC_PsychicShouldersDesc>
+  <!-- EN: Helmet -->
+  <HPWC_PsychicHelmet>Casque</HPWC_PsychicHelmet>
+  <!-- EN: How much the hemophage warcasket helmet will raise or lower the pilot's psychic sensitivity. -->
+  <HPWC_PsychicHelmetDesc>De combien le casque de warcasket hémophage augmente ou réduit la sensibilité psychique du pilote.</HPWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-120%" or "+60%". {1} and {2} are the psychic sensitivity a baseliner and a sanguophage end up with in the full set, such as "50%". The second key is for a sum of zero and has no {0} -->
+  <!-- EN: The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1} and a sanguophage at {2}. -->
+  <HPWC_PsychicSummary>L'ensemble complet modifie la sensibilité psychique du pilote de {0}. Elle passe ainsi à {1} chez un humain de base et à {2} chez un sanguophage.</HPWC_PsychicSummary>
+  <!-- EN: The full set does not change its pilot's psychic sensitivity, leaving a baseliner at {1} and a sanguophage at {2}. -->
+  <HPWC_PsychicSummaryNone>L'ensemble complet ne modifie pas la sensibilité psychique du pilote. Elle reste à {1} chez un humain de base et à {2} chez un sanguophage.</HPWC_PsychicSummaryNone>
+
   <!-- Work section (Source/1.6/Settings/Settings_Work.cs, WorkSetting.cs). The boxes are the game's own work types -->
   <!-- EN: Enabled work types -->
   <HPWC_SectionWork>Tâches activées</HPWC_SectionWork>

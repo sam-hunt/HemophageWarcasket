@@ -62,6 +62,7 @@ Biotech `Japanese (日本語).tar`.
 | JobDef / ability job reports | TargetAの手足を引きちぎっている / 手足を引きちぎっている | Core+Biotech reportStrings (TargetAをハッキングしている, TargetAから異種胚を抽出している): progressive, no period. |
 | the rumor frame (paragraph 2) | 〜と考える人もいます. / 〜と信じている人もいます. | Biotech `Sanguophage.description` (…と考える人もいます.サングオファージが人類の文明全体を密かに指揮していると信じている人もいます.); 密かに from the same sentence. |
 | paragraphs 2 and 3 | 第10世代は政府の計画から生まれました.…… / ヘモファージ・シリーズは,パイロットのヘモゲンで動きます.…… | This mod's prose, byte-identical across the three descriptions; the full text is `1.6/Languages/Japanese/DefInjected/ThingDef/Apparel_Hemophage.xml`. The program sentence reuses Overlord's shipped wording (鹵獲した宙賊の装備は政府のパワーアーマーを核に作り直され,ほかの形では軍務を続けられない退役軍人に支給されました). |
+| psychic sensitivity / baseliner (the settings' psychic section) | 精神感応性 / ベースライナー | Core `PsychicSensitivity.label`; Biotech `Baseliner.label` |
 
 ## Ported from the siblings
 

@@ -57,6 +57,7 @@ the upstream rows; a VFEP term is changed there first.
 | lesser warcaskets | carcaças de guerra comuns | Coined: VFEP's basic sets. `menores` reads "smaller", `inferiores` judges them. |
 | down (a pawn) | incapacitar | Overlord's `fica incapacitado`; Core's `abatido` also means slaughtered in a verb. |
 | Required research / None | Pesquisa necessária / Nenhuma (agreeing with pesquisa); points floor None = Nenhum | Core None "Nenhum". |
+| psychic sensitivity / baseliner (the settings' psychic section) | Sensibilidade psíquica / humano padrão | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## Ported from the siblings
 

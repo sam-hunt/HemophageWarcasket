@@ -70,6 +70,7 @@ are grounded against the Core and Biotech `Korean (한국어).tar`.
 | faction anger | 대상이 속한 세력의 분노를 삽니다 | Core Keyed `Faction` (세력). |
 | hold their nerve near fire | 불 가까이에서도 평정을 잃지 않다 | Coined. |
 | the set's paragraph 2 and series paragraph | 10세대 워캐스킷은 노획한 해적 장비를 정부 사업단이…… / 헤모파지 시리즈는 조종사의 혈액정수로 움직입니다…… | This mod's prose, byte-identical across the three descriptions; the full text is `1.6/Languages/Korean/DefInjected/ThingDef/Apparel_Hemophage.xml`. |
+| psychic sensitivity / baseliner (the settings' psychic section) | 정신 감응력 / 일반인 | Core `PsychicSensitivity.label`; Biotech `Baseliner.label` |
 
 ## Ported from the siblings
 
