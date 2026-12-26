@@ -1,3 +1,3 @@
 # TODOs
 
-- **Siblings' patch hardening** the hardening there is built and tested but not booted in game. The template's CLAUDE.md line 112 still needs its rewording once your pending edit lands, and the nine non-warcasket mods still call PatchAll unguarded.
+- **Unguarded PatchAll in the other mods** Eight non-warcasket mods still patch through one `PatchAll(assembly)` call, where a class that throws leaves every later class unpatched: BetterTradersGuild, ArchotechAndroidHardware, UniqueMeleeWeapons, MindTheBump, XenogermTraderStock, PersonaWeaponsUnbound, UniqueWeaponsUnbound and BionicThumbGuild. Port `ModInit`'s class-by-class loop to each as it next gets a release, the first three first. BetterTradersGuild and UniqueMeleeWeapons patch from the Mod constructor, so the loop goes there and not into a static constructor. ArchotechThumb has no patch class and needs nothing.
