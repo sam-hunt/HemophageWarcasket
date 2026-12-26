@@ -121,8 +121,8 @@
   <HPWC_PsychicHelmet>Helmet</HPWC_PsychicHelmet>
   <HPWC_PsychicHelmetDesc>How much the hemophage warcasket helmet will raise or lower the pilot's psychic sensitivity.</HPWC_PsychicHelmetDesc>
   <!-- {0} is the three rows' sum as a signed percentage, such as "-120%" or "+60%". {1} and {2} are the psychic sensitivity a baseliner and a sanguophage end up with in the full set, such as "50%". The second key is for a sum of zero and has no {0} -->
-  <HPWC_PsychicSummary>The full set changes its pilot's psychic sensitivity by {0}, which will leave a baseliner at {1} and a sanguophage at {2}.</HPWC_PsychicSummary>
-  <HPWC_PsychicSummaryNone>The full set does not change its pilot's psychic sensitivity, which will leave a baseliner at {1} and a sanguophage at {2}.</HPWC_PsychicSummaryNone>
+  <HPWC_PsychicSummary>The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1} and a sanguophage at {2}.</HPWC_PsychicSummary>
+  <HPWC_PsychicSummaryNone>The full set does not change its pilot's psychic sensitivity, leaving a baseliner at {1} and a sanguophage at {2}.</HPWC_PsychicSummaryNone>
 
   <!-- Work section (Source/1.6/Settings/Settings_Work.cs, WorkSetting.cs). The boxes are the game's own work types -->
   <HPWC_SectionWork>Enabled work types</HPWC_SectionWork>
